@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prenotazioni Barbiere</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Prenota il tuo appuntamento</h1>
+      <p>Seleziona servizio, data e orario disponibili.</p>
+    </header>
+
+    <section class="card">
+      <h2>1. Seleziona il servizio</h2>
+      <div id="service-options" class="service-options">
+        <!-- Opzioni caricate via JavaScript -->
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>2. Scegli la data</h2>
+      <div class="field">
+        <label for="date">Data</label>
+        <input id="date" type="date" />
+      </div>
+      <div class="hint">I giorni disponibili mostrano gli orari liberi.</div>
+    </section>
+
+    <section class="card">
+      <h2>3. Scegli l'orario</h2>
+      <div id="time-slots" class="time-slots">
+        <p class="empty">Seleziona una data per vedere gli orari disponibili.</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>4. Inserisci i tuoi dati</h2>
+      <form id="booking-form">
+        <div class="field">
+          <label for="name">Nome</label>
+          <input id="name" type="text" placeholder="Mario Rossi" required />
+        </div>
+        <div class="field">
+          <label for="phone">Telefono</label>
+          <input id="phone" type="tel" placeholder="333 1234567" required />
+        </div>
+        <button type="submit" class="primary">Conferma prenotazione</button>
+      </form>
+      <p id="status" class="status"></p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
